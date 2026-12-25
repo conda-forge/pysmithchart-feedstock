@@ -1,13 +1,13 @@
 {% set name = "pysmithchart" %}
-{% set version = "0.9.0" %}
+{% set version = "0.9.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pysmithchart/pysmithchart-{{ version }}.tar.gz
-  sha256: 8811610e2f83ed44799eaee3b22cae18f102989db949935b291a846b6c3a5203
+  url: https://files.pythonhosted.org/packages/source/p/pysmithchart/pysmithchart-{{ version }}.tar.gz
+  sha256: 6fc883db121c5b07a84f853024d95260d09d9e5cafddaf0712389379be6ce292
 
 build:
   noarch: python
